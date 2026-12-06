@@ -1,3 +1,7 @@
+:- multifile atomo/3.
+:- multifile ligacaosimples/3.
+:- multifile ligacaodupla/3.
+:- multifile ligacaotripla/3.
 /* Depois de carregar este arquivo e o arquivo da molécula:
      ?- id_principal(s1).            % imprime a função principal
      ?- grupo_principal(s1, Grupo).  % devolve o grupo no argumento*/
