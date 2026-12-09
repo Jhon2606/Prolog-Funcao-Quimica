@@ -63,6 +63,29 @@ Várias moléculas podem ser carregadas ao mesmo tempo, pois cada uma tem seu c�
 
 Crie um arquivo `.pl` com os predicados `atomo/3`, `ligacaosimples/3`, `ligacaodupla/3` e `ligacaotripla/3`, usando um código único para a molécula (veja `molecula_simples_1.pl` como modelo). Elementos aceitos: `hidrogenio`, `carbono`, `oxigenio`, `nitrogenio`, `fluor`, `cloro`, `bromo`, `iodo`.
 
+## Testes automáticos
+
+O arquivo `testes.pl` roda o módulo em todas as moléculas de teste de uma vez: `s1` a `s12` (simples) e `c1` (composta, com grupos secundários). Para cada uma, imprime a função principal, o sufixo e os grupos secundários.
+
+### Como executar
+
+Abra o `swipl` **dentro da pasta do projeto** e digite:
+
+```prolog
+[testes].
+testar_todas.
+```
+
+Ou direto pelo terminal:
+
+```bash
+swipl -g "testar_todas, halt" testes.pl
+```
+
+### Adicionando novos testes
+
+Crie o arquivo `molecula_*.pl` com um código único e adicione esse código na lista `moleculas_teste` do `testes.pl`.
+
 ### Integrantes
 - Jhonatas Vinicius
 - Kaio Faria
