@@ -64,6 +64,6 @@ Várias moléculas podem ser carregadas ao mesmo tempo, pois cada uma tem seu c�
 Crie um arquivo `.pl` com os predicados `atomo/3`, `ligacaosimples/3`, `ligacaodupla/3` e `ligacaotripla/3`, usando um código único para a molécula (veja `molecula_simples_1.pl` como modelo). Elementos aceitos: `hidrogenio`, `carbono`, `oxigenio`, `nitrogenio`, `fluor`, `cloro`, `bromo`, `iodo`.
 
 ### Integrantes
-- Nome 1
-- Nome 2
-- Nome 3
+- Jhonatas Vinicius
+- Kaio Faria
+- Enzo Gama
