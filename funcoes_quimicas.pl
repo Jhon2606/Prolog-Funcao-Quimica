@@ -74,7 +74,7 @@ amina(M) :-
 
 % Álcool: hidroxila
 alcool(M) :-
-    carbono(M,C),
+    carbono(M,C), \+ dupla(M,C,_),
     oxigenio(M,O), simples(M,C,O),
     hidrogenio(M,H), simples(M,O,H).
 
